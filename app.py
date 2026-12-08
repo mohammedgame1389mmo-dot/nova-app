@@ -2248,4 +2248,4 @@ def static_files(filename):
     return send_from_directory(os.path.join(BASE_DIR, "static"), filename)
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
