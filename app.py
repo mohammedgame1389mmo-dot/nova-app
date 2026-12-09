@@ -6,9 +6,17 @@ app = Flask(__name__)
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 MANIFEST = {
-    "name": "نُوا | برنامه‌ریز من", "short_name": "نُوا", "start_url": "/", "scope": "/",
-    "display": "standalone", "orientation": "portrait", "background_color": "#f3efff",
-    "theme_color": "#7651b5", "dir": "rtl", "lang": "fa",
+    "id": "/?v=3",
+    "name": "نُوا | برنامه‌ریز من",
+    "short_name": "نُوا",
+    "start_url": "/?v=3",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f3efff",
+    "theme_color": "#7651b5",
+    "dir": "rtl",
+    "lang": "fa",
     "icons": [
         {"src": "/static/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
         {"src": "/static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
