@@ -25,7 +25,7 @@ MANIFEST = {
 }
 
 SW_JS = """
-const CACHE = "nova-v9";
+const CACHE = "nova-v10";
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(["/", "/manifest.json"])).catch(() => {}));
   self.skipWaiting();
